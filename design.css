@@ -1,0 +1,165 @@
+body {
+     font-family: "Epunda Slab", serif;
+ 
+}
+
+nav {
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+div img {
+    height: 162px;
+    width: 250px;
+    margin: -30px;
+}
+
+
+nav ul {
+    display: flex;
+    gap: 40px;
+    background-image: linear-gradient(to bottom, rgb(24, 162, 248), rgb(152, 201, 234));
+    padding: 30px 85px;
+    border-radius: 50px;
+    margin: 14px 1px 1px 364px;
+    
+    
+}
+
+li {
+    list-style: none;
+    font-style: underline;
+    cursor: pointer;
+}
+
+.first{
+    background-image: linear-gradient(to right ,rgb(125, 229, 219) , rgb(152, 201, 234) );
+    height: 550px;
+    margin: 40px auto;
+    width: 1300px;
+    border-radius: 50px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-bottom: 7px solid black;
+    box-sizing: border-box;
+    padding: 126px;
+}
+
+ button{
+    border-radius: 7px;
+    padding: 6px 15px;
+    margin: 20px 5px;
+    cursor: pointer;
+}
+
+.lone{
+    font-size: 50px;
+}
+
+.ltwo{
+    font-size: 40px;
+}
+
+.ltwo span{
+    font-weight: 800;
+}
+
+.rightside img{
+    height: 400px;
+    width: 400px;
+}
+
+.project{
+     background-image: linear-gradient(to right ,rgb(152, 201, 234) , rgb(125, 229, 219) );
+    height: 550px;
+    margin: 40px auto;
+    width: 1300px;
+    border-radius: 50px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-bottom: 7px solid black;
+    box-sizing: border-box;
+    padding: 126px;
+}
+
+.project img{
+    height: 250px;
+    width: 350px;
+    border-radius: 20px;
+    border: 3px solid black;
+}
+.projectinfo{
+    margin: 10px 10px 10px 211px;
+    box-sizing: border-box;
+    padding: 95px;
+}
+
+.projectinfo h1{
+    font-size: 50px;
+    font-weight: 900;
+    
+}
+
+.projectinfo p{
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.button button{
+     border-radius: 7px;
+    padding: 6px 15px;
+    margin: 20px 5px;
+    cursor: pointer;
+}
+
+.project2{
+    flex-direction: row-reverse;
+     background-image: linear-gradient(to right ,rgb(125, 229, 219) , rgb(152, 201, 234) );
+    height: 550px;
+    margin: 40px auto;
+    width: 1300px;
+    border-radius: 50px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-bottom: 7px solid black;
+    box-sizing: border-box;
+    padding: 126px;
+}
+
+.project2 img{
+     height: 250px;
+    width: 350px;
+    border-radius: 20px;
+    border: 3px solid rgb(255, 255, 255);
+}
+
+.projectinfo2{
+    margin: 10px 211px 10px 10px;
+    box-sizing: border-box;
+    padding: 95px;
+}
+
+.projectinfo2 h1{
+    font-size: 50px;
+    font-weight: 900;
+    
+}
+
+.projectinfo2 p{
+    font-size: 20px;
+    font-weight: 600;
+}
+
+
+footer{
+    text-align: center;
+    margin: 20px;
+    font-size: 20px;
+    font-weight: 600;
+}
+
